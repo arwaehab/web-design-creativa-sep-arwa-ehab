@@ -1,0 +1,347 @@
+.image-card{
+    position: relative;
+    min-height: 530px;
+    height: 100%;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.sign-in-image{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.form-input{
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #9ca3af;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.sign-in-btn{
+    background-color: #2563eb ;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+}
+.bg-color{
+  background-color:#eeeeee;
+}
+.a-hover:hover{
+    color: black;
+}
+
+.announcement-bar{
+    background-color: #eeeeee ;
+}
+.main{
+  min-height: 400px;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("../assets/WhatsApp Image 2026-11-18 at 5.00.54 PM.jpeg");
+  border-radius: 25px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 400px;
+}
+
+.filter-select{
+  min-width: 180px;
+}
+
+.img-wrap{
+  min-height: 250px;
+  flex: 0 0 50%;
+}
+.img-wrap img{
+  max-width: 100%;
+  max-height: 200px;
+}
+
+
+
+
+
+
+
+*{
+    font-family: "Cairo" , sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.fg-darkgray {
+  color: #232627;
+}
+
+.fg-gray {
+  color: #6c7275;
+}
+
+.fg-lightblack {
+  color: #343839;
+}
+.bg-light-gray{
+  background-color: lightgrey;
+}
+
+.fg-blue {
+  color: #377dff;
+}
+
+.bg-semiblack {
+  background-color: #141718;
+}
+
+header {
+  background-color: #f7999d;
+}
+.alert {
+  height: 50px;
+}
+
+.time {
+  margin-left: 41%;
+}
+.bg-transparent {
+  background-color: transparent;
+}
+.img {
+  background-image: url(../assets/image_no_text.png);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+
+}
+.Unveil {
+   font-size: 70px;
+}
+.now {
+  color: #f5545c;
+  font-weight: bold;
+}
+.just {
+  width: 100px;
+  height: 350px;
+}
+.heart {
+  display: none;
+}
+.item-cart:hover .heart {
+  display: flex;
+}
+.button-cart {
+  display: none;
+}
+.item-cart:hover .button-cart {
+  display: flex;
+  padding-left: 30%;
+  padding-right: 30%;
+}
+
+.wish.active i {
+  color: red;
+}
+.just-in-images .owl-dots {
+  top: -10%;
+  position: absolute;
+  right: 0;
+}
+
+.best {
+  height: 200px;
+}
+.bg-green {
+  background-color: #10b981;
+}
+
+del {
+  text-decoration: line-through;
+  text-decoration-thickness: 3px;
+  text-decoration-color: rgba(128, 128, 128, 0.568);
+}
+.bg-gray {
+  background-color: #9e9e9e34;
+}
+.fg-blue {
+  color: #3b82f6;
+}
+.nav-owl{
+    top: -10%;
+  position: absolute;
+  right: 0;
+  
+}
+.owl-prev span{
+  font-size: 50px;
+}
+.owl-next span{
+  font-size: 50px;
+}
+
+
+/* Start Product Page */
+.alert-product {
+  background-color: #eee;
+}
+
+.product:hover {
+  color: white;
+}
+
+.breadcrumb-item:last-child .breadcrumb-link {
+  color: black;
+}
+
+.breadcrumb-link:hover {
+  background-color: #f3f5f7;
+}
+
+.premium-hoodie .row .col-6 .images-hoodie .image {
+  width: 47%;
+}
+
+.premium-hoodie .row .col-6 .images-hoodie .image .New {
+  top: 5%;
+  left: 6%;
+}
+
+.premium-hoodie .row .col-6 .images-hoodie .image .dis {
+  top: 27%;
+  left: 6%;
+}
+
+.premium-hoodie .price {
+  border-color: #e8ecef;
+}
+
+.premium-hoodie .counter-time div {
+  background-color: #eee;
+  padding: 5%;
+}
+
+.premium-hoodie .counter-down {
+  border-color: #e8ecef;
+
+}
+
+.premium-hoodie .row .col-6 .price svg {
+  margin-right: -15px;
+}
+
+.choose-color .img-list li {
+  width: 20%;
+}
+
+.choose-color .img-list li.active {
+  border: 2px solid black;
+}
+
+.quantity,
+.quantity .btn {
+  background-color: #e8ecef;
+}
+
+.quantity {
+  width: 35%;
+}
+
+.wishlist {
+  width: 60%;
+}
+
+.wishlist .btn {
+  background-color: transparent;
+  border-color: black;
+}
+
+.wishlist .btn.active i {
+  color: red;
+}
+
+.accordion .accordion-item:last-child .accordion-body .btn {
+  border-color: black;
+  left: 35%;
+}
+
+.join {
+  background-image: url(../assets/Scandinavian\ Dresser\ and\ Fringed\ Sofa.png);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  height: 300px;
+}
+
+.join .details {
+  top: 30%;
+}
+
+.join .details form i {
+  bottom: 30%;
+  left: 0;
+}
+
+.join .details form input {
+  padding: 0 280px 10px 35px;
+  outline: none;
+}
+
+.join .details form .btn {
+  bottom: 5%;
+  right: 0;
+}
+
+.owl-products .item:first-child .New {
+  top: 5%;
+  left: 5%;
+}
+
+.owl-products .item:first-child .dis {
+  top: 20%;
+  left: 5%;
+}
+
+.owl-products .item .owl-add-to-cart {
+  bottom: 25%;
+  left: 19%;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.owl-products .item:hover .owl-add-to-cart {
+  opacity: 1;
+}
+
+/* End Product Page */
+
+/* Start Contact Us Page */
+.about_us {
+  background-color: #eee;
+}
+
+.about_us .row .right_part {
+  padding: 125px 90px;
+}
+
+.contact-us .cards .card {
+  background-color: #eee;
+  width: 32%;
+}
+
+.form_map .form form input {
+  border-style: solid;
+}
+
+.support {
+  background-color: #eee;
+}
+/* End Contact Us Page
+
+

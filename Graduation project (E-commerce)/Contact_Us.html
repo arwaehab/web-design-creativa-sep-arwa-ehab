@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+      integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/Final_Project.css" />
+    <link rel="stylesheet" href="css/Final_Project_Responsive.css" />
+  </head>
+  <body class="bg-white fg-black">
+    <header class="d-flex alert-product">
+      <div
+        class="alert theme-warning w-100 bg-transparent m-auto border-0 justify-content-center d-flex time"
+        role="alert"
+      >
+        <h1 class="text-center text-sm text pb-2 fg-lightblack d-flex">
+          <i class="fa-solid fa-tags"></i>
+          <span class="px-2">30% off Storewide-Limited Time!</span>
+          <p>
+            <a
+              href="#"
+              class="border-bottom border-1 fg-blue text-decoration-none border-white text-decoration-underline"
+              >Shop Now<i
+                class="fa-solid fa-arrow-right-long text-decoration-underline"
+              ></i
+            ></a>
+          </p>
+        </h1>
+        <button
+          type="button"
+          class="border-0 ms-auto bg-transparent"
+          data-bs-dismiss="alert"
+          aria-label="Close"
+        >
+          <i class="fa-solid fa-xmark fg-gray"></i>
+        </button>
+      </div>
+    </header>
+    <nav class="container navbar-content">
+      <div
+        class="justify-content-between d-flex gap-3 px-1 bg-white fg-black position-relative align-items-center"
+      >
+        <h1 class="heading w-25 fs-xl text ps-12 ms-12">VisioCreate.</h1>
+
+        <ul
+          class="justify-content-start d-flex gap-12 align-items-center my-5 w-50 ps-12 lists-bigscreen"
+        >
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Shop</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Product</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact Us</a>
+          </li>
+        </ul>
+        <nav
+          class="navbar menu-mobile lg:navbar-expand bg-1 fg-2 position-absolute start-0 d-none"
+        >
+          <button
+            class="product btn-icon navbar-toggler fg-black"
+            type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#navbarNavMenu"
+            aria-controls="navbarNavMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog
+            class="drawer drawer-end"
+            tabindex="-1"
+            id="navbarNavMenu"
+            aria-labelledby="navbarNavMenuLabel"
+          >
+            <div class="drawer-header">
+              <h5 class="drawer-title" id="navbarNavMenuLabel">Menu</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="drawer"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Shop</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Product</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Contact Us</a>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </nav>
+
+        <div
+          class="d-flex justify-content-end align-items-center px-12 navbar-icons"
+        >
+          <button
+            type="button"
+            class="border-0 bg-transparent search-button"
+            aria-label="#"
+          >
+            <i class="fa-solid fa-magnifying-glass fg-black"></i>
+          </button>
+          <button
+            type="button"
+            class="border-0 bg-transparent account-button"
+            aria-label="#"
+          >
+            <i class="fa-regular fa-circle-user fg-black"></i>
+          </button>
+          <button
+            type="button"
+            class="border-0 bg-transparent cart-button"
+            aria-label="#"
+          >
+            <i class="fa-solid fa-box fg-black"></i>
+          </button>
+          <button
+            type="button"
+            class="border-0 bg-black rounded-pill h-50 cart-btn"
+            aria-label="#"
+          >
+            0
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div class="contact-container container pt-3 pb-3">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a class="breadcrumb-link" href="#">Home</a>
+          </li>
+          <li class="breadcrumb-divider"></li>
+          <li class="breadcrumb-item" aria-current="page">
+            <a class="breadcrumb-link active" href="#">Contact Us</a>
+          </li>
+        </ol>
+      </nav>
+      <h3 class="contact-heading fg-semiblack fs-6xl mt-12 w-75">
+        We believe in sustainable decor. We're passionate about life at home.
+      </h3>
+      <p class="contact-par fg-gray fs-lg fw-bold mt-8 w-75">
+        Our features timeless furniture, with natural fabrics, curved lines,
+        plenty of mirrors and classic design, which can be incorporated into any
+        decor project. The piece enchant for their sobriety, to last for
+        generations, faithful to the shapes of each period, with a touch of the
+        present.
+      </p>
+      <div class="about_us mt-12 mb-12 rounded-3">
+        <div class="row">
+          <div class="col-6 left_part">
+            <img
+              src="assets/Sunlit Caramel Modern Living Room.png"
+              alt=""
+              class="w-100 rounded-9 h-100"
+            />
+          </div>
+          <div class="col-6 right_part">
+            <h3 class="fg-semiblack fs-4xl mb-8">About Us</h3>
+            <p class="fg-gray fs-lg m-0 mb-4">
+              VisioCreate is a gift & decorations store based in HCMC, Vietnam.
+              Est since 2019.
+            </p>
+            <p class="fg-gray fs-lg m-0 mb-8">
+              Our customer service is always prepared to support you 24/7
+            </p>
+            <a href="#" class="fg-lightblack fs-xl"
+              >Shop Now
+              <i
+                class="fa-solid fa-arrow-right-long text-decoration-underline"
+              ></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-us">
+        <h3 class="heading text-center fs-3xl">Contact Us</h3>
+        <div
+          class="cards d-flex flex-wrap align-items-center justify-content-between text-center mt-12 mb-12"
+        >
+          <div class="card rounded-6 p-6 ps-12 pe-12 border-0">
+            <div class="icon">
+              <svg
+                width="50"
+                height="50"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                class="fg-semiblack"
+              >
+                <path
+                  d="M20 12V18C20 20.2091 18.2091 22 16 22H8C5.79086 22 4 20.2091 4 18V12"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                  stroke="#141718"
+                />
+                <path
+                  d="M7.23122 2H16.7687C18.5861 2 20.2203 3.24475 20.8953 5.14305L21.6533 7.27487C21.8827 7.92019 22.0413 8.61074 21.8739 9.27488C21.4776 10.8478 20.1917 12 18.6666 12C16.8257 12 15.3333 10.3211 15.3333 8.25C15.3333 10.3211 13.8409 12 12 12C10.159 12 8.66663 10.3211 8.66663 8.25C8.66663 10.3211 7.17424 12 5.3333 12C3.8082 12 2.52232 10.8478 2.12598 9.27488C1.95862 8.61074 2.11723 7.92019 2.34667 7.27487L3.10466 5.14305C3.7796 3.24476 5.41387 2 7.23122 2Z"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                  stroke="#141718"
+                />
+                <path
+                  d="M15 22V19C15 17.3431 13.6569 16 12 16C10.3431 16 9 17.3431 9 19V22H15Z"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                  stroke="#141718"
+                />
+              </svg>
+            </div>
+            <p class="text-uppercase fg-gray fw-bold fs-xl mt-6">Address</p>
+            <p class="fg-black fs-lg fw-bold">
+              234 Hai Trieu, Ho Chi Minh City, Viet Nam
+            </p>
+          </div>
+          <div class="card rounded-6 p-6 ps-12 pe-12 border-0">
+            <div class="icon">
+              <svg
+                width="50"
+                height="50"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                class="fg-semiblack"
+              >
+                <path
+                  d="M21 17.3541V19C21 20.1046 20.1046 21 19 21C10.1634 21 3 13.8366 3 5C3 3.89543 3.89543 3 5 3H6.64593C7.46374 3 8.19916 3.4979 8.50289 4.25722L9.31654 6.29136C9.70285 7.25714 9.28438 8.35781 8.35402 8.82299L8 9C8 9 8.5 11.5 10.5 13.5C12.5 15.5 15 16 15 16L15.177 15.646C15.6422 14.7156 16.7429 14.2971 17.7086 14.6835L19.7428 15.4971C20.5021 15.8008 21 16.5363 21 17.3541Z"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                  stroke="#141718"
+                />
+              </svg>
+            </div>
+            <p class="text-uppercase fg-gray fw-bold fs-xl mt-6">Contact Us</p>
+            <p class="fg-black fs-lg fw-bold">+84 234 567 890</p>
+          </div>
+          <div class="card rounded-6 p-6 ps-12 pe-12 border-0">
+            <div class="icon">
+              <svg
+                width="50"
+                height="50"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                class="fg-semiblack"
+              >
+                <path
+                  d="M6 8L9.7812 10.5208C11.1248 11.4165 12.8752 11.4165 14.2188 10.5208L18 8M6 21H18C20.2091 21 22 19.2091 22 17V7C22 4.79086 20.2091 3 18 3H6C3.79086 3 2 4.79086 2 7V17C2 19.2091 3.79086 21 6 21Z"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke="#141718"
+                />
+              </svg>
+            </div>
+            <p class="text-uppercase fg-gray fw-bold fs-xl mt-6">Email</p>
+            <p class="fg-black fs-lg fw-bold">hello@VisioCreate.com</p>
+          </div>
+        </div>
+      </div>
+      <div class="form_map mt-12 mb-12">
+        <div class="row">
+          <div class="col-6 form pe-10">
+            <form action="">
+              <label
+                for="userFullName"
+                class="fg-gray fs-lg fw-bold text-uppercase d-block mb-5"
+                >Full Name</label
+              >
+              <input
+                type="text"
+                id="userFullName"
+                class="bg-transparent border-1 w-100 rounded-5 p-4 fs-lg mb-5"
+                placeholder="Your Name"
+              />
+              <label
+                for="userEmail"
+                class="fg-gray fs-lg fw-bold text-uppercase d-block mb-5"
+                >Email Address</label
+              >
+              <input
+                type="email"
+                id="userEmail"
+                class="bg-transparent border-1 w-100 rounded-5 p-4 fs-lg mb-5"
+                placeholder="Your Email"
+              />
+              <label
+                for="userMessage"
+                class="fg-gray fs-lg fw-bold text-uppercase d-block mb-5"
+                >Message</label
+              >
+              <textarea
+                name=""
+                id="userMessage"
+                class="bg-transparent fs-lg rounded-5 p-5 mb-5"
+                placeholder="Your Message"
+                rows="5"
+                cols="70"
+              ></textarea>
+              <button class="btn d-block fs-xl ps-12 pe-12 pt-5 pb-5 rounded-9">
+                Send Message
+              </button>
+            </form>
+          </div>
+          <div class="col-6 map position-relative">
+            <div
+              class="icon position-absolute top-50 start-50 translate-middle"
+            >
+              <svg
+                width="100"
+                height="100"
+                viewBox="0 0 64 64"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M32 58.6666C41 58.6666 56 42.1282 56 29.037C56 15.9458 45.2548 5.33325 32 5.33325C18.7452 5.33325 8 15.9458 8 29.037C8 42.1282 23 58.6666 32 58.6666ZM32 37.3333C36.4183 37.3333 40 33.7515 40 29.3333C40 24.915 36.4183 21.3333 32 21.3333C27.5817 21.3333 24 24.915 24 29.3333C24 33.7515 27.5817 37.3333 32 37.3333Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#141718"
+                />
+                <circle cx="32" cy="29.6514" r="20" fill="#141718" />
+                <path
+                  d="M40 29.6514V35.6514C40 37.8605 38.2091 39.6514 36 39.6514H28C25.7909 39.6514 24 37.8605 24 35.6514V29.6514"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                  stroke="#FEFEFE"
+                />
+                <path
+                  d="M27.2312 19.6514H36.7687C38.5861 19.6514 40.2203 20.8961 40.8953 22.7944L41.6533 24.9262C41.8827 25.5716 42.0413 26.2621 41.8739 26.9262C41.4776 28.4991 40.1917 29.6514 38.6666 29.6514C36.8257 29.6514 35.3333 27.9724 35.3333 25.9014C35.3333 27.9724 33.8409 29.6514 32 29.6514C30.159 29.6514 28.6666 27.9724 28.6666 25.9014C28.6666 27.9724 27.1742 29.6514 25.3333 29.6514C23.8082 29.6514 22.5223 28.4991 22.126 26.9262C21.9586 26.2621 22.1172 25.5716 22.3467 24.9262L23.1047 22.7944C23.7796 20.8961 25.4139 19.6514 27.2312 19.6514Z"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                  stroke="#FEFEFE"
+                />
+                <path
+                  d="M35 39.6514V36.6514C35 34.9945 33.6569 33.6514 32 33.6514C30.3431 33.6514 29 34.9945 29 36.6514V39.6514H35Z"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                  stroke="#FEFEFE"
+                />
+              </svg>
+            </div>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13814.440822147271!2d31.246674455751922!3d30.048038798744038!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145840c7487e04cd%3A0x3377b407fe2c3754!2z2YjYs9i3INin2YTYqNmE2K_YjCDYqNin2Kgg2KfZhNmE2YjZgtiMINi52KfYqNiv2YrZhtiMINmF2K3Yp9mB2LjYqSDYp9mE2YLYp9mH2LHYqeKArA!5e0!3m2!1sar!2seg!4v1794765038277!5m2!1sar!2seg"
+              width="700"
+              height="582"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              class="rounded-9"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="support mt-12">
+      <div
+        class="container d-flex flex-wrap justify-content-between pt-12 pb-12 ps-7 pe-7"
+      >
+        <div class="part">
+          <svg
+            width="50"
+            height="50"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M14 19V7M14 19H16M14 19H9M14 7C14 4.79086 12.2091 3 10 3H6C3.79086 3 2 4.79086 2 7V15C2 16.8652 3.27667 18.4323 5.00384 18.875M14 7H17.2091C17.7172 7 18.2063 7.1934 18.577 7.54093L21.3679 10.1574C21.7712 10.5355 22 11.0636 22 11.6165V17C22 18.1046 21.1046 19 20 19M20 19C20 20.1046 19.1046 21 18 21C16.8954 21 16 20.1046 16 19M20 19C20 17.8954 19.1046 17 18 17C16.8954 17 16 17.8954 16 19M9 19C9 20.1046 8.10457 21 7 21C5.89543 21 5 20.1046 5 19C5 18.958 5.00129 18.9163 5.00384 18.875M9 19C9 17.8954 8.10457 17 7 17C5.93742 17 5.06838 17.8286 5.00384 18.875"
+              stroke-width="1.5"
+              stroke="#141718"
+            />
+            <path
+              d="M10 8L8 8"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke="#141718"
+            />
+            <path
+              d="M10 12L6 12"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke="#141718"
+            />
+          </svg>
+
+          <h5 class="fs-xl mt-6 fw-bold">Free Shipping</h5>
+          <p class="fg-gray fs-lg">Order above $200</p>
+        </div>
+        <div class="part">
+          <svg
+            width="50"
+            height="50"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect
+              x="2"
+              y="4"
+              width="20"
+              height="16"
+              rx="4"
+              stroke-width="1.5"
+              stroke="#141718"
+            />
+            <circle cx="12" cy="12" r="2" stroke-width="1.5" stroke="#141718" />
+            <circle cx="18" cy="12" r="1" fill="#141718" />
+            <circle cx="6" cy="12" r="1" fill="#141718" />
+          </svg>
+
+          <h5 class="fs-xl mt-6 fw-bold">Money-back</h5>
+          <p class="fg-gray fs-lg">30 days guarantee</p>
+        </div>
+        <div class="part">
+          <svg
+            width="50"
+            height="50"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M16 8H8M16 8C18.2091 8 20 9.79086 20 12V18C20 20.2091 18.2091 22 16 22H8C5.79086 22 4 20.2091 4 18V12C4 9.79086 5.79086 8 8 8M16 8V6C16 3.79086 14.2091 2 12 2C9.79086 2 8 3.79086 8 6V8M12 16V14"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke="#141718"
+            />
+          </svg>
+
+          <h5 class="fs-xl mt-6 fw-bold">Secure Payments</h5>
+          <p class="fg-gray fs-lg">Secured by Stripe</p>
+        </div>
+        <div class="part">
+          <svg
+            width="50"
+            height="50"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M21 17.3541V19C21 20.1046 20.1046 21 19 21C10.1634 21 3 13.8366 3 5C3 3.89543 3.89543 3 5 3H6.64593C7.46374 3 8.19916 3.4979 8.50289 4.25722L9.31654 6.29136C9.70285 7.25714 9.28438 8.35781 8.35402 8.82299L8 9C8 9 8.5 11.5 10.5 13.5C12.5 15.5 15 16 15 16L15.177 15.646C15.6422 14.7156 16.7429 14.2971 17.7086 14.6835L19.7428 15.4971C20.5021 15.8008 21 16.5363 21 17.3541Z"
+              stroke-width="1.5"
+              stroke-linejoin="round"
+              stroke="#141718"
+            />
+          </svg>
+
+          <h5 class="fs-xl mt-6 fw-bold">24/7 Support</h5>
+          <p class="fg-gray fs-lg">Phone and Email support</p>
+        </div>
+      </div>
+    </div>
+    <footer class="product-footer bg-semiblack fg-white">
+      <div class="container p-12">
+        <div
+          class="heading d-flex justify-content-between align-items-center mb-12 align-items-center"
+        >
+          <div class="title">
+            <h3 class="border-end w-fit pe-8 border-5 d-inline-block fs-2xl">
+              VisioCreate
+            </h3>
+            <hr class="w-25 m-auto mt-3 mb-4 border-4 d-none" />
+            <p class="fg-gray d-inline-block ps-8 fs-lg">
+              Gift & Decoration Store
+            </p>
+          </div>
+          <ul class="d-flex gap-12">
+            <li>
+              <a href="#" class="text-decoration-none fg-gray fs-lg">Home</a>
+            </li>
+            <li>
+              <a href="#" class="text-decoration-none fg-gray fs-lg">Shop</a>
+            </li>
+            <li>
+              <a href="#" class="text-decoration-none fg-gray fs-lg">Product</a>
+            </li>
+            <li>
+              <a href="#" class="text-decoration-none fg-gray fs-lg">Blog</a>
+            </li>
+            <li>
+              <a href="#" class="text-decoration-none fg-gray fs-lg"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div
+          class="copyright d-flex justify-content-between align-items-center border-top border-2 pt-6 pb-6 fs-lg"
+        >
+          <div class="d-flex align-items-center">
+            <p class="me-12 fg-gray mb-0">
+              Copyright &copy; 2023 VisioCreate. All rights reserved
+            </p>
+            <div class="links">
+              <a href="#" class="fg-white fw-bold text-decoration-none me-12"
+                >Privacy Policy</a
+              >
+              <a href="#" class="fg-white fw-bold text-decoration-none"
+                >Terms of Use</a
+              >
+            </div>
+          </div>
+          <ul class="icons d-flex gap-6 mb-0 fs-xl">
+            <li>
+              <a href="#" class="fg-white"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="fg-white"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="fg-white">
+                <i class="fa-brands fa-youtube"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"
+      integrity="sha512-3gJwYpMe3QewGELv8k/BX9vcqhryRdzRMxVfq6ngyWXwo03GFEzjsUm8Q7RZcHPHksttq7/GFoxjCVUjkjvPdw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+      integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+    <script src="js/Final_Project.js"></script>
+  </body>
+</html>

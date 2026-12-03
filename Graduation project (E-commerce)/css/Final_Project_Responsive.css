@@ -1,0 +1,406 @@
+.account-mobile-select {
+    display: none;
+}
+@media (max-width: 767px) {
+  /* Start Product Page */
+  .alert {
+    margin: 0;
+  }
+  .menu-mobile {
+    display: block;
+  }
+  .navbar-content > div .navbar-icons {
+    padding: 0 5%;
+  }
+  .lists-bigscreen {
+    display: none;
+  }
+  .search-button {
+    display: none;
+  }
+  .account-button {
+    display: none;
+  }
+  .premium-hoodie {
+    padding: 6%;
+  }
+  .images-hoodie {
+    display: none;
+  }
+  .premium-hoodie-mobile {
+    display: block;
+  }
+  .right-hoodie-part {
+    width: 100%;
+    padding: 0 6%;
+    margin: 3% 0;
+  }
+  .right-hoodie-part .heading {
+    padding: 0;
+  }
+  .right-hoodie-part .choose-color .colors {
+    gap: 6%;
+  }
+  .counter-down {
+    display: block;
+  }
+  .right-hoodie-part .accordion .accordion-body .comment .image {
+    width: 100%;
+    margin: 20% 10% 0 0;
+  }
+  .accordion .accordion-item:last-child .accordion-body .btn {
+    left: 25%;
+  }
+  .owl-products .item .owl-add-to-cart {
+    bottom: 28%;
+    left: 13%;
+  }
+  .owl-products .item .owl-add-to-cart button {
+    font-size: 25px;
+    padding: 5% 20%;
+  }
+  .join {
+    background-color: #eee;
+    background-image: none;
+  }
+  .join .details {
+    width: 100%;
+    padding: 3%;
+  }
+  .join .details h3 {
+    font-size: 28px;
+  }
+  .join .details form input {
+    padding: 0 145px 10px 35px;
+  }
+  .product-footer {
+    background-color: #232627;
+  }
+  .product-footer .heading,
+  .product-footer .heading ul,
+  .product-footer .copyright > div {
+    flex-direction: column;
+  }
+  .product-footer .copyright {
+    flex-direction: column-reverse;
+  }
+  .product-footer .heading .title {
+    text-align: center;
+  }
+  .product-footer .heading .title > h3 {
+    border: none;
+    padding: 0;
+    font-size: 40px;
+  }
+  .product-footer .heading .title hr {
+    display: block;
+  }
+  .product-footer .heading .title > p,
+  .product-footer .heading > ul li a,
+  .product-footer .copyright > div > p {
+    color: #c1c3c5;
+  }
+  .product-footer .heading .title > p {
+    padding: 0;
+  }
+  .product-footer .heading > ul {
+    text-align: center;
+    padding: 0;
+  }
+  .product-footer .copyright > div > p {
+    text-align: center;
+    margin: 5% 0;
+  }
+  .product-footer .copyright .links {
+    margin: 5% 0;
+  }
+  .sign-in-container {
+    width: 75%;
+    max-width: 350px;
+    padding: 8px;
+    margin: 20px auto;
+  }
+  .sign-in-row {
+    flex-direction: column;
+    margin: 0;
+  }
+  .image-side {
+    width: 100%;
+    padding: 0;
+  }
+  .image-card {
+    width: 100%;
+    height: 270px;
+    overflow: hidden;
+    border-radius: 20px;
+  }
+  .sign-in-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+  }
+  .form-side {
+    width: 100%;
+    padding: 15px 5px;
+  }
+  .form-side > div {
+    width: 100%;
+    padding: 8px;
+  }
+  .form-title {
+    font-size: 25px;
+    margin-bottom: 15px;
+  }
+  .form-side p {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+  .form-input {
+    width: 100%;
+    font-size: 12px;
+  }
+
+  .form-side .mb-6 {
+    margin-bottom: 15px;
+  }
+  #sign-in-form .d-flex.justify-content-between {
+    align-items: center;
+    gap: 5px;
+  }
+  #sign-in-form .form-checkbox label {
+    font-size: 11px;
+  }
+
+  #sign-in-form .form-checkbox input {
+    width: 15px;
+    height: 15px;
+  }
+
+  #sign-in-form a {
+    font-size: 10px;
+  }
+  .sign-in-btn {
+    width: 100%;
+    font-size: 12px;
+    margin-top: 5px;
+  }
+  .announcement-bar p {
+    font-size: 0.8rem;
+  }
+  .main {
+    min-height: 150px;
+    padding: 25px 10px;
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+  }
+  .main h1 {
+    font-size: 25px;
+    margin-bottom: 10px;
+  }
+  .main p {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+
+  .filter-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .filter-group {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+  .filter-group > div {
+    width: 100%;
+  }
+  .filter-group label {
+    margin-bottom: 8px;
+    font-size: 12px;
+  }
+  .filter-select {
+    width: 100%;
+    height: 40px;
+    border-radius: 8px;
+  }
+  .sort-group {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+  .sort-group select {
+    width: auto;
+    margin-right: auto;
+  }
+  #productLayout {
+    width: 100%;
+    margin-top: 25px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  #productLayout > div {
+    width: 100%;
+    padding: 0 12px;
+    margin-top: 20px;
+  }
+  #productLayout > div > .d-flex {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .img-wrap {
+    width: 100%;
+    height: 220px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .img-wrap > div:first-child {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    bottom: auto;
+    transform: none;
+    z-index: 2;
+  }
+
+  .img-wrap > div:first-child > div {
+    position: static;
+  }
+
+  .img-wrap span {
+    width: fit-content;
+    margin-bottom: 5px;
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+
+  .product-info {
+    width: 100%;
+    padding: 5px 0;
+  }
+
+  .product-info .fg-black.mb-3 {
+    margin-bottom: 5px;
+    font-size: 12px;
+  }
+
+  .product-info h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+  }
+
+  .product-info p {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  .product-info button {
+    font-size: 12px;
+  }
+.container {
+        padding-top: 20px ;
+        padding-bottom: 20px ;
+}
+
+    .container > h1 {
+        font-size: 24px ;
+        margin-top: 10px ;
+        margin-bottom: 25px ;
+    }
+
+    .container > .row {
+        flex-direction: column;
+        gap: 20px ;
+        margin: 0;
+    }
+
+    .container > .row > .col-3 {
+        width: 100%;
+        padding: 0;
+    }
+
+    .container > .row > .col-3 > div {
+        padding: 15px ;
+        border-radius: 15px ;
+    }
+
+    .avatar {
+        width: 65px;
+        height: 65px;
+        object-fit: cover;
+    }
+
+    .avatar-badge {
+        width: 20px;
+        height: 20px;
+    }
+
+    .container > .row > .col-3 h2 {
+        font-size: 14px ;
+        margin-bottom: 10px;
+    }
+    .container > .row > .col-3 nav {
+        display: none ;
+    }
+
+    .account-mobile-select {
+        display: block;
+        width: 100%;
+        height: 38px;
+        font-size: 12px;
+        border-radius: 8px;
+        box-shadow: none;
+    }
+
+    .container > .row > section.col-8 {
+        width: 100%;
+        padding: 0;
+    }
+
+    /* Form headings */
+    .container > .row > section h2 {
+        font-size: 16px !important;
+        margin-bottom: 15px !important;
+    }
+
+    /* Labels */
+    .container > .row > section label {
+        font-size: 9px !important;
+        margin-bottom: 5px;
+    }
+
+    /* Inputs */
+    .container > .row > section .form-control {
+        width: 100%;
+        font-size: 11px;
+        padding: 8px 10px !important;
+        margin-bottom: 10px !important;
+        border-radius: 7px !important;
+    }
+
+    /* Input groups spacing */
+    .container > .row > section .mb-4 {
+        margin-bottom: 12px !important;
+    }
+
+    /* Description */
+    .container > .row > section .form-text {
+        font-size: 9px;
+        margin-top: -5px;
+    }
+
+    /* Save button */
+    .container > .row > section > button {
+        font-size: 11px;
+        padding: 10px 20px !important;
+        margin-bottom: 20px !important;
+    }
+
+}

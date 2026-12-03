@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+      integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/Final_Project.css" />
+    <link rel="stylesheet" href="css/Final_Project_Responsive.css" />
+  </head>
+  <body class="bg-white fg-black">
+    <header class="d-flex alert-product">
+      <div
+        class="alert theme-warning w-100 bg-transparent m-auto border-0 justify-content-center d-flex time"
+        role="alert"
+      >
+        <h1 class="text-center text-sm text pb-2 fg-lightblack d-flex">
+          <i class="fa-solid fa-tags"></i>
+          <span class="px-2">30% off Storewide-Limited Time!</span>
+          <p>
+            <a
+              href="#"
+              class="border-bottom border-1 fg-blue text-decoration-none border-white text-decoration-underline"
+              >Shop Now<i
+                class="fa-solid fa-arrow-right-long text-decoration-underline"
+              ></i
+            ></a>
+          </p>
+        </h1>
+        <button
+          type="button"
+          class="border-0 ms-auto bg-transparent"
+          data-bs-dismiss="alert"
+          aria-label="Close"
+        >
+          <i class="fa-solid fa-xmark fg-gray"></i>
+        </button>
+      </div>
+    </header>
+    <nav class="container navbar-content">
+      <div
+        class="justify-content-between d-flex gap-3 px-1 bg-white fg-black position-relative align-items-center"
+      >
+        <h1 class="heading w-25 fs-xl text ps-12 ms-12">VisioCreate.</h1>
+
+        <ul
+          class="justify-content-start d-flex gap-12 align-items-center my-5 w-50 ps-12 lists-bigscreen"
+        >
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="shop.html">Shop</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="product.html">Product</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="Contact_Us.html">Contact Us</a>
+          </li>
+        </ul>
+        <nav
+          class="navbar menu-mobile lg:navbar-expand bg-1 fg-2 position-absolute start-0 d-none"
+        >
+          <button
+            class="product btn-icon navbar-toggler fg-black"
+            type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#navbarNavMenu"
+            aria-controls="navbarNavMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog
+            class="drawer drawer-end"
+            tabindex="-1"
+            id="navbarNavMenu"
+            aria-labelledby="navbarNavMenuLabel"
+          >
+            <div class="drawer-header">
+              <h5 class="drawer-title" id="navbarNavMenuLabel">Menu</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="drawer"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Shop</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Product</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Contact Us</a>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </nav>
+
+        <div
+          class="d-flex justify-content-end align-items-center px-12 navbar-icons"
+        >
+          <button
+            type="button"
+            class="border-0 bg-transparent search-button"
+            aria-label="#"
+          >
+            <i class="fa-solid fa-magnifying-glass fg-black"></i>
+          </button>
+          <button
+            type="button"
+            class="border-0 bg-transparent account-button"
+            aria-label="#"
+          >
+            <i class="fa-regular fa-circle-user fg-black"></i>
+          </button>
+          <button
+            type="button"
+            class="border-0 bg-transparent cart-button"
+            aria-label="#"
+          >
+            <i class="fa-solid fa-box fg-black"></i>
+          </button>
+          <button
+            type="button"
+            class="border-0 bg-black rounded-pill h-50 cart-btn"
+            aria-label="#"
+          >
+            0
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div class="container pt-3 pb-3">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a class="breadcrumb-link" href="#">Home</a>
+          </li>
+          <li class="breadcrumb-divider"></li>
+          <li class="breadcrumb-item">
+            <a class="breadcrumb-link" href="#">Shop</a>
+          </li>
+          <li class="breadcrumb-divider"></li>
+          <li class="breadcrumb-item" aria-current="page">
+            <a class="breadcrumb-link" href="#">Living Room</a>
+          </li>
+          <li class="breadcrumb-divider"></li>
+          <li class="breadcrumb-item" aria-current="page">
+            <a class="breadcrumb-link active" href="#">Product</a>
+          </li>
+        </ol>
+      </nav>
+      <section class="premium-hoodie pt-5 pb-5">
+        <div class="row">
+          <div class="col-6 h-100 left-hoodie-part">
+            <div class="images-hoodie w-100 d-flex flex-wrap gap-9">
+              <div class="image position-relative">
+                <span
+                  class="New bg-white fg-black text-uppercase fs-lg fw-bold pt-3 pb-3 ps-6 pe-6 rounded-6 position-absolute"
+                  >New</span
+                >
+                <span
+                  class="dis bg-success fg-white fs-lg fw-bold pt-3 pb-3 ps-6 pe-6 rounded-6 position-absolute"
+                  >-50%</span
+                >
+                <img
+                  src="assets/04-model-wearing-hoodie.jpg"
+                  class="w-100 rounded-9 h-100"
+                  alt=""
+                />
+              </div>
+              <div class="image">
+                <img
+                  src="assets/01-front-view.jpg"
+                  class="w-100 rounded-9 h-100"
+                  alt=""
+                />
+              </div>
+              <div class="image">
+                <img
+                  src="assets/02-back-view.jpg"
+                  class="w-100 rounded-9 h-100"
+                  alt=""
+                />
+              </div>
+              <div class="image">
+                <img
+                  src="assets/03-side-view.jpg"
+                  class="w-100 rounded-9 h-100"
+                  alt=""
+                />
+              </div>
+              <div class="image">
+                <img
+                  src="assets/05-drawstring-detail.jpg"
+                  class="w-100 rounded-9 h-100"
+                  alt=""
+                />
+              </div>
+              <div class="image">
+                <img
+                  src="assets/06-fabric-pocket-detail.jpg"
+                  class="w-100 rounded-9 h-100"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+          <div class="container premium-hoodie-mobile position-relative d-none">
+            <div
+              id="carouselEndsLoop"
+              class="carousel slide"
+              data-bs-ends="loop"
+            >
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <button
+                    class="btn-icon btn-sm position-absolute top-50 start-0 ms-5 bg-white rounded-circle fg-black"
+                    type="button"
+                    data-bs-target="#carouselEndsLoop"
+                    data-bs-slide="prev"
+                    style="--bs-carousel-control-icon-width: 1rem"
+                  >
+                    <span class="carousel-icon-prev" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                  </button>
+                  <button
+                    class="btn-icon btn-sm position-absolute top-50 end-0 me-5 bg-white rounded-circle fg-black"
+                    type="button"
+                    data-bs-target="#carouselEndsLoop"
+                    data-bs-slide="next"
+                    style="--bs-carousel-control-icon-width: 1rem"
+                  >
+                    <span class="carousel-icon-next" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                  </button>
+                </div>
+              </div>
+              <div class="carousel-inner rounded-5">
+                <div class="carousel-item active">
+                  <img
+                    src="assets/04-model-wearing-hoodie.jpg"
+                    class="d-block w-100 rounded-5"
+                    alt="..."
+                  />
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="assets/01-front-view.jpg"
+                    class="d-block w-100 rounded-5"
+                    alt="..."
+                  />
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="assets/02-back-view.jpg"
+                    class="d-block w-100 rounded-5"
+                    alt="..."
+                  />
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="assets/03-side-view.jpg"
+                    class="d-block w-100 rounded-5"
+                    alt="..."
+                  />
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="assets/05-drawstring-detail.jpg"
+                    class="d-block w-100 rounded-5"
+                    alt="..."
+                  />
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="assets/06-fabric-pocket-detail.jpg"
+                    class="d-block w-100 rounded-5"
+                    alt="..."
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 ps-12 pe-12 right-hoodie-part">
+            <div class="rating d-flex column-gap-6 align-items-center">
+              <div class="icons">
+                <i class="fa-solid fa-star fs-md fg-darkgray"></i>
+                <i class="fa-solid fa-star fs-md fg-darkgray"></i>
+                <i class="fa-solid fa-star fs-md fg-darkgray"></i>
+                <i class="fa-solid fa-star fs-md fg-darkgray"></i>
+                <i class="fa-solid fa-star fs-md fg-darkgray"></i>
+              </div>
+              <p class="fs-md fw-bold mb-0 fg-darkgray">11 Reviews</p>
+            </div>
+            <div class="heading">
+              <h3 class="fs-2xl pt-1 fw-bold fg-darkgray">Premium Hoodie</h3>
+            </div>
+            <p class="description fs-sm pt-1 fg-gray">
+              Experience everyday comfort with a touch of luxury. Crafted from
+              premium soft fabric, this oversized hoodie combines a relaxed fit
+              with timeless style, making it perfect for effortless everyday
+              looks.
+            </p>
+            <div class="price fw-bold border-bottom border-3 pb-3">
+              <span class="new me-2 fs-xl fg-darkgray">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="30"
+                  height="40"
+                  fill="currentColor"
+                  class="bi bi-currency-dollar mb-2"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M4 10.781c.148 1.667 1.513 2.85 3.591 3.003V15h1.043v-1.216c2.27-.179 3.678-1.438 3.678-3.3 0-1.59-.947-2.51-2.956-3.028l-.722-.187V3.467c1.122.11 1.879.714 2.07 1.616h1.47c-.166-1.6-1.54-2.748-3.54-2.875V1H7.591v1.233c-1.939.23-3.27 1.472-3.27 3.156 0 1.454.966 2.483 2.661 2.917l.61.162v4.031c-1.149-.17-1.94-.8-2.131-1.718zm3.391-3.836c-1.043-.263-1.6-.825-1.6-1.616 0-.944.704-1.641 1.8-1.828v3.495l-.2-.05zm1.591 1.872c1.287.323 1.852.859 1.852 1.769 0 1.097-.826 1.828-2.2 1.939V8.73z"
+                  />
+                </svg>
+                <span class="ms-2">199.00</span>
+              </span>
+              <span class="old text-decoration-line-through fs-lg fg-gray">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="30"
+                  height="40"
+                  fill="currentColor"
+                  class="bi bi-currency-dollar mb-2"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M4 10.781c.148 1.667 1.513 2.85 3.591 3.003V15h1.043v-1.216c2.27-.179 3.678-1.438 3.678-3.3 0-1.59-.947-2.51-2.956-3.028l-.722-.187V3.467c1.122.11 1.879.714 2.07 1.616h1.47c-.166-1.6-1.54-2.748-3.54-2.875V1H7.591v1.233c-1.939.23-3.27 1.472-3.27 3.156 0 1.454.966 2.483 2.661 2.917l.61.162v4.031c-1.149-.17-1.94-.8-2.131-1.718zm3.391-3.836c-1.043-.263-1.6-.825-1.6-1.616 0-.944.704-1.641 1.8-1.828v3.495l-.2-.05zm1.591 1.872c1.287.323 1.852.859 1.852 1.769 0 1.097-.826 1.828-2.2 1.939V8.73z"
+                  />
+                </svg>
+                <span class="ms-2 text-decoration-line-through">400.00</span>
+              </span>
+            </div>
+            <div class="counter-down mt-10 border-bottom border-3 pb-5 d-none">
+              <p class="fg-lightblack fs-lg mb-5">Offer express in:</p>
+              <div
+                class="counter-time d-flex justify-content-between rounded-3 fs-3xl fw-bold"
+              >
+                <div id="days">15</div>
+                <div id="hours">16</div>
+                <div id="minutes">50</div>
+                <div id="seconds">30</div>
+              </div>
+              <div
+                class="names d-flex align-items-center gap-8 fg-gray justify-content-center"
+              >
+                <p class="mt-3 ms-5">Days</p>
+                <p class="mt-3">Hours</p>
+                <p class="mt-3">Minutes</p>
+                <p class="mt-3">Seconds</p>
+              </div>
+            </div>
+            <div class="sizes pt-1">
+              <p class="mb-1 fw-bold fs-md fg-gray">Measurements</p>
+              <p class="fg-black mb-0 fs-lg">S, M, L, XL, XXL</p>
+            </div>
+            <div class="choose-color">
+              <p class="fs-md fw-bold fg-gray">Choose Color ></p>
+              <h3 id="selected-color" class="fs-lg">Black</h3>
+              <ul class="d-flex flex-wrap img-list ps-0 gap-9 colors">
+                <li class="active" data-color="Black">
+                  <img src="assets/01-front-view.jpg" alt="" class="w-100" />
+                </li>
+                <li data-color="White">
+                  <img src="assets/01-white-front.jpg" alt="" class="w-100" />
+                </li>
+                <li data-color="Brown">
+                  <img src="assets/02-brown-front.png" alt="" class="w-100" />
+                </li>
+                <li data-color="Gray">
+                  <img src="assets/03-gray-front.png" alt="" class="w-100" />
+                </li>
+              </ul>
+            </div>
+            <div class="d-flex align-items-center mt-3 column-gap-8">
+              <div class="quantity d-flex align-items-center rounded-9">
+                <button class="btn fg-black fs-lg w-50" id="minus">−</button>
+
+                <span id="quantity" class="fs-lg">1</span>
+
+                <button class="btn fg-black fs-lg w-50" id="plus">+</button>
+              </div>
+              <div class="wishlist">
+                <button
+                  class="btn w-100 fs-lg fg-black border-3 rounded-9"
+                  id="wishlist"
+                >
+                  <i class="fa-regular fa-heart"></i>
+                  Wishlist
+                </button>
+              </div>
+            </div>
+            <div class="add-to-cart mt-1">
+              <button class="btn w-100 fs-xl p-3 btn-cart">Add To Cart</button>
+            </div>
+            <ul class="sku d-flex ps-0 mt-1 fs-md gap-12 mb-0">
+              <li class="header text-uppercase me-12 fg-gray"><p>sku</p></li>
+              <li class="ms-12"><p>HD-001-BLK</p></li>
+            </ul>
+            <ul class="category d-flex fs-md ps-0 gap-12 mb-0">
+              <li class="header text-uppercase me-5 fg-gray">
+                <p>category</p>
+              </li>
+              <li><p>Hoodies & Sweatshirts</p></li>
+            </ul>
+            <div class="accordion">
+              <details
+                class="accordion-item bg-white fg-black border-0"
+                name="accordionExample"
+                open
+              >
+                <summary class="accordion-header bg-white fg-darkgray fs-md">
+                  Additional Info
+                  <svg
+                    class="accordion-icon"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m2 5 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div class="accordion-body">
+                  <p class="fg-gray fs-md fw-bold">Details</p>
+                  <p class="fg-lightblack fs-sm">
+                    Our versatile men's hoodie, crafted from a premium
+                    cotton-fleece blend for ultimate comfort, features a modern
+                    fit, an adjustable drawstring hood, and a generous kangaroo
+                    pocket. This designed staple offers durable warmth for daily
+                    style, perfect for layering.
+                  </p>
+                  <p class="fg-gray fs-md fw-bold">Packaging</p>
+                  <p class="fg-lightblack fs-sm">
+                    Width: 12", Height: 3", Length: 14"
+                  </p>
+                  <p class="fg-lightblack fs-sm">Weight: 1 lb 8 oz</p>
+                  <p class="fg-lightblack fs-sm">Package(s): 1</p>
+                </div>
+              </details>
+              <details
+                class="accordion-item bg-white fg-black border-0"
+                name="accordionExample"
+              >
+                <summary class="accordion-header bg-white fg-darkgray fs-md">
+                  Questions
+                  <svg
+                    class="accordion-icon"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m2 5 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div class="accordion-body">
+                  <p class="fs-sm fg-lightblack">
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                    Praesentium aliquid doloremque assumenda ad eos neque
+                    voluptatibus inventore numquam expedita ut provident enim
+                    error laborum hic eligendi facilis id accusamus quidem
+                    reprehenderit, sint vel maxime cupiditate iste totam!
+                    Debitis consequatur est repudiandae ipsa, quidem aliquam
+                    porro expedita atque consectetur, autem alias.
+                  </p>
+                </div>
+              </details>
+              <details
+                class="accordion-item bg-white fg-black border-0"
+                name="accordionExample"
+              >
+                <summary class="accordion-header bg-white fg-darkgray fs-md">
+                  Review (11)
+                  <svg
+                    class="accordion-icon"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m2 5 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div class="accordion-body">
+                  <div class="comment d-flex border-bottom">
+                    <div class="image image w-25 h-25 me-12">
+                      <img
+                        src="assets/avatar-1.jpg"
+                        alt=""
+                        class="w-100 rounded-circle"
+                      />
+                    </div>
+                    <div class="details">
+                      <h3 class="fg-darkgray fw-bold fs-md">Sofi Harvets</h3>
+                      <div class="icons">
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                      </div>
+                      <p class="fs-sm fg-gray">
+                        i bought it 3 weeks ago and now come back just to say
+                        "Awesome Product". i really enjoy it
+                      </p>
+                      <div
+                        class="tools d-flex fw-bold fg-gray position-relative"
+                        style="left: 25%"
+                      >
+                        <p class="me-12">Like</p>
+                        <p>Reply</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="comment d-flex border-bottom mt-3">
+                    <div class="image image w-25 h-25 me-12">
+                      <img
+                        src="assets/avatar-2.jpg"
+                        alt=""
+                        class="w-100 rounded-circle"
+                      />
+                    </div>
+                    <div class="details">
+                      <h3 class="fg-darkgray fw-bold fs-md">Nicolas Jensen</h3>
+                      <div class="icons">
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                      </div>
+                      <p class="fs-sm fg-gray">
+                        i bought it 3 weeks ago and now come back just to say
+                        "Awesome Product". i really enjoy it
+                      </p>
+                      <div
+                        class="tools d-flex fw-bold fg-gray position-relative"
+                        style="left: 25%"
+                      >
+                        <p class="me-12">Like</p>
+                        <p>Reply</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="comment d-flex border-bottom mt-1">
+                    <div class="image image w-25 h-25 me-12">
+                      <img
+                        src="assets/avatar-3.jpg"
+                        alt=""
+                        class="w-100 rounded-circle"
+                      />
+                    </div>
+                    <div class="details">
+                      <h3 class="fg-darkgray fw-bold fs-md">Nicolas Jensen</h3>
+                      <div class="icons">
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                      </div>
+                      <p class="fs-sm fg-gray">
+                        i bought it 3 weeks ago and now come back just to say
+                        "Awesome Product". i really enjoy it
+                      </p>
+                      <div
+                        class="tools d-flex fw-bold fg-gray position-relative"
+                        style="left: 25%"
+                      >
+                        <p class="me-12">Like</p>
+                        <p>Reply</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="comment d-flex border-bottom mt-1">
+                    <div class="image image w-25 h-25 me-12">
+                      <img
+                        src="assets/avatar-4.jpg"
+                        alt=""
+                        class="w-100 rounded-circle"
+                      />
+                    </div>
+                    <div class="details">
+                      <h3 class="fg-darkgray fw-bold fs-md">Nicolas Jensen</h3>
+                      <div class="icons">
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                      </div>
+                      <p class="fs-sm fg-gray">
+                        i bought it 3 weeks ago and now come back just to say
+                        "Awesome Product". i really enjoy it
+                      </p>
+                      <div
+                        class="tools d-flex fw-bold fg-gray position-relative"
+                        style="left: 25%"
+                      >
+                        <p class="me-12">Like</p>
+                        <p>Reply</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="comment d-flex border-bottom mt-3">
+                    <div class="image image w-25 h-25 me-12">
+                      <img
+                        src="assets/avatar-5.jpg"
+                        alt=""
+                        class="w-100 rounded-circle"
+                      />
+                    </div>
+                    <div class="details">
+                      <h3 class="fg-darkgray fw-bold fs-md">Nicolas Jensen</h3>
+                      <div class="icons">
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                        <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+                      </div>
+                      <p class="fs-sm fg-gray">
+                        i bought it 3 weeks ago and now come back just to say
+                        "Awesome Product". i really enjoy it
+                      </p>
+                      <div
+                        class="tools d-flex fw-bold fg-gray position-relative"
+                        style="left: 25%"
+                      >
+                        <p class="me-12">Like</p>
+                        <p>Reply</p>
+                      </div>
+                    </div>
+                  </div>
+                  <button
+                    class="btn bg-transparent fg-darkgray fs-sm pe-8 ps-8 pt-3 pb-2 border-2 rounded-pill mt-3 text-center position-relative"
+                  >
+                    Load More
+                  </button>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="more-products pt-12 pb-12">
+        <div class="header d-flex justify-content-between align-items-center">
+          <h3 class="fs-xl fw-bold">You might also like</h3>
+          <a href="#" class="fg-black"
+            >More Products
+            <i
+              class="fa-solid fa-arrow-right-long text-decoration-underline"
+            ></i
+          ></a>
+        </div>
+        <div class="owl-carousel owl-products owl-theme pt-12 pb-12">
+          <div class="item position-relative">
+            <img src="assets/01_black_tshirt.jpg" alt="" class="rounded-9" />
+            <span
+              class="New bg-white fg-black text-uppercase fs-lg fw-bold pt-3 pb-3 ps-6 pe-6 rounded-6 position-absolute"
+              >New</span
+            >
+            <span
+              class="dis bg-success fg-white fs-lg fw-bold pt-3 pb-3 ps-6 pe-6 rounded-6 position-absolute"
+              >-50%</span
+            >
+            <div class="owl-add-to-cart mt-1 position-absolute">
+              <button class="btn fs-xl p-3 ps-8 pe-8 btn-cart">Add To Cart</button>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+            </div>
+            <p class="mb-0">Black T-shirt</p>
+            <div class="price">
+              <span class="new me-3 fg-darkgray fw-bold">$199.00</span>
+              <span class="old text-decoration-line-through fg-gray"
+                >$400.00</span
+              >
+            </div>
+          </div>
+          <div class="item">
+            <img src="assets/02_gray_hoodie.jpg" alt="" class="rounded-9" />
+            <div class="owl-add-to-cart mt-1 position-absolute">
+              <button class="btn fs-xl p-3 ps-8 pe-8 btn-cart">Add To Cart</button>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+            </div>
+            <p class="mb-0">Gray Hoodie</p>
+            <div class="price">
+              <span>$24.99</span>
+            </div>
+          </div>
+          <div class="item">
+            <img src="assets/03_cream_buttonup.jpg" alt="" class="rounded-9" />
+            <div class="owl-add-to-cart mt-1 position-absolute">
+              <button class="btn fs-xl p-3 ps-8 pe-8 btn-cart">Add To Cart</button>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+            </div>
+            <p class="mb-0">Cream Buttonup</p>
+            <div class="price">
+              <span>$24.99</span>
+            </div>
+          </div>
+          <div class="item">
+            <img
+              src="assets/04_black_cargo_pants.jpg"
+              alt=""
+              class="rounded-9"
+            />
+            <div class="owl-add-to-cart mt-1 position-absolute">
+              <button class="btn fs-xl p-3 ps-8 pe-8 btn-cart">Add To Cart</button>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+            </div>
+            <p class="mb-0">Black Cargo Pants</p>
+            <div class="price">
+              <span>$24.99</span>
+            </div>
+          </div>
+          <div class="item">
+            <img
+              src="assets/05_green_sweatshirt.jpg"
+              alt=""
+              class="rounded-9"
+            />
+            <div class="owl-add-to-cart mt-1 position-absolute">
+              <button class="btn fs-xl p-3 ps-8 pe-8 btn-cart">Add To Cart</button>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+            </div>
+            <p class="mb-0">Green Sweatshirt</p>
+            <div class="price">
+              <span>$24.99</span>
+            </div>
+          </div>
+          <div class="item">
+            <img src="assets/06_denim_jacket.jpg" alt="" class="rounded-9" />
+            <div class="owl-add-to-cart mt-1 position-absolute">
+              <button class="btn fs-xl p-3 ps-8 pe-8 btn-cart">Add To Cart</button>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+            </div>
+            <p class="mb-0">Denim Jacket</p>
+            <div class="price">
+              <span>$24.99</span>
+            </div>
+          </div>
+          <div class="item">
+            <img
+              src="assets/07_beige_puffer_jacket.jpg"
+              alt=""
+              class="rounded-9"
+            />
+            <div class="owl-add-to-cart mt-1 position-absolute">
+              <button class="btn fs-xl p-3 ps-8 pe-8 btn-cart">Add To Cart</button>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+            </div>
+            <p class="mb-0">Beige Puffer Jacket</p>
+            <div class="price">
+              <span>$24.99</span>
+            </div>
+          </div>
+          <div class="item">
+            <img src="assets/08_gray_sweatpants.jpg" alt="" class="rounded-9" />
+            <div class="owl-add-to-cart mt-1 position-absolute">
+              <button class="btn fs-xl p-3 ps-8 pe-8 btn-cart">Add To Cart</button>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+            </div>
+            <p class="mb-0">Gray Sweatpants</p>
+            <div class="price">
+              <span>$24.99</span>
+            </div>
+          </div>
+          <div class="item">
+            <img
+              src="assets/09_navy_striped_sweater.jpg"
+              alt=""
+              class="rounded-9"
+            />
+            <div class="owl-add-to-cart mt-1 position-absolute">
+              <button class="btn fs-xl p-3 ps-8 pe-8 btn-cart">Add To Cart</button>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+              <i class="fa-solid fa-star fs-sm fg-darkgray"></i>
+            </div>
+            <p class="mb-0">Striped Sweater</p>
+            <div class="price">
+              <span>$24.99</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section class="join text-center">
+      <div class="details position-relative w-50 m-auto">
+        <h3 class="fs-3xl">Join Our Newsletter</h3>
+        <p class="fs-lg">Sign up for deals, new products and promotions</p>
+        <form action="" class="position-relative text-center m-auto w-fit">
+          <i class="fa-regular fa-envelope position-absolute fs-lg fg-gray"></i>
+          <input
+            type="email"
+            placeholder="Email address"
+            class="bg-transparent border-0 border-bottom"
+          />
+          <button class="btn position-absolute bg-transparent fg-gray w-fit">
+            Signup
+          </button>
+        </form>
+      </div>
+    </section>
+    <footer class="product-footer bg-semiblack fg-white">
+      <div class="container p-12">
+        <div
+          class="heading d-flex justify-content-between align-items-center mb-12 align-items-center"
+        >
+          <div class="title">
+            <h3 class="border-end w-fit pe-8 border-5 d-inline-block fs-2xl">
+              VisioCreate
+            </h3>
+            <hr class="w-25 m-auto mt-3 mb-4 border-4 d-none" />
+            <p class="fg-gray d-inline-block ps-8 fs-lg">
+              Gift & Decoration Store
+            </p>
+          </div>
+          <ul class="d-flex gap-12">
+            <li>
+              <a href="#" class="text-decoration-none fg-gray fs-lg">Home</a>
+            </li>
+            <li>
+              <a href="#" class="text-decoration-none fg-gray fs-lg">Shop</a>
+            </li>
+            <li>
+              <a href="#" class="text-decoration-none fg-gray fs-lg">Product</a>
+            </li>
+            <li>
+              <a href="#" class="text-decoration-none fg-gray fs-lg">Blog</a>
+            </li>
+            <li>
+              <a href="#" class="text-decoration-none fg-gray fs-lg"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div
+          class="copyright d-flex justify-content-between align-items-center border-top border-2 pt-6 pb-6 fs-lg"
+        >
+          <div class="d-flex align-items-center">
+            <p class="me-12 fg-gray mb-0">
+              Copyright &copy; 2023 VisioCreate. All rights reserved
+            </p>
+            <div class="links">
+              <a href="#" class="fg-white fw-bold text-decoration-none me-12"
+                >Privacy Policy</a
+              >
+              <a href="#" class="fg-white fw-bold text-decoration-none"
+                >Terms of Use</a
+              >
+            </div>
+          </div>
+          <ul class="icons d-flex gap-6 mb-0 fs-xl">
+            <li>
+              <a href="#" class="fg-white"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="fg-white"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="fg-white">
+                <i class="fa-brands fa-youtube"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"
+      integrity="sha512-3gJwYpMe3QewGELv8k/BX9vcqhryRdzRMxVfq6ngyWXwo03GFEzjsUm8Q7RZcHPHksttq7/GFoxjCVUjkjvPdw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+      integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+
+    <script src="js/Final_Project.js"></script>
+    <!-- <script src="js/Final_Projecttt.js"></script> -->
+  </body>
+</html>
